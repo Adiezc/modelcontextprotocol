@@ -1680,6 +1680,9 @@ export interface Prompt extends BaseMetadata, Icons {
 /**
  * Describes an argument that a prompt can accept.
  *
+ * @example Required argument with title
+ * {@includeCode ./examples/PromptArgument/required-argument-with-title.json}
+ *
  * @category `prompts/list`
  */
 export interface PromptArgument extends BaseMetadata {

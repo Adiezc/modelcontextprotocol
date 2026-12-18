@@ -1,0 +1,6 @@
+{
+  "name": "language",
+  "title": "Programming Language",
+  "description": "The language the code is written in, such as python or typescript",
+  "required": true
+}
